@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <symbol id="light-position" viewBox="0 0 64 64">
+    <path d="M20 21c-8 4-8 18 0 22M44 21c8 4 8 18 0 22M14 24 6 20M13 32H4M14 40l-8 4M50 24l8-4M51 32h9M50 40l8 4" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="light-dipped" viewBox="0 0 64 64">
+    <path d="M57 14H41c-9 0-15 8-15 18s6 18 15 18h16zM20 21 5 25M20 31 5 35M20 41 5 45" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="light-main" viewBox="0 0 64 64">
+    <path d="M57 14H41c-9 0-15 8-15 18s6 18 15 18h16zM21 21H5M21 31H5M21 41H5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="light-front-fog" viewBox="0 0 64 64">
+    <path d="M57 14H41c-9 0-15 8-15 18s6 18 15 18h16zM20 21 5 25M20 31 5 35M20 41 5 45M15 17c-5 2 5 4 0 7s5 5 0 7 5 5 0 8" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="light-rear-fog" viewBox="0 0 64 64">
+    <path d="M7 14h16c9 0 15 8 15 18S32 50 23 50H7zM43 21h15M43 31h17M43 41h15M49 17c5 2-5 4 0 7s-5 5 0 7-5 5 0 8" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="light-auto-main" viewBox="0 0 64 64">
+    <path d="M48 13H37c-7 0-12 8-12 17s5 17 12 17h11zM20 20H6M20 30H6M20 40H6" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="48" cy="43" r="13" fill="#101d2a" stroke="currentColor" stroke-width="3.2"/>
+    <path d="M42.5 48 48 37l5.5 11M44.5 44h7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="light-direction" viewBox="0 0 64 64">
+    <path d="M27 22H7v-7L1 25l6 10v-7h20M37 42h20v7l6-10-6-10v7H37" fill="none" stroke="currentColor" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="light-hazard" viewBox="0 0 64 64">
+    <path d="M32 6 59 55H5z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M32 22v15M32 45v.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="warn-parking" viewBox="0 0 64 64">
+    <path d="M17 12c-7 5-10 12-10 20s3 15 10 20M47 12c7 5 10 12 10 20s-3 15-10 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="17" fill="none" stroke="currentColor" stroke-width="3.5"/>
+    <path d="M27 42V22h8a6 6 0 0 1 0 12h-8" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="warn-brake" viewBox="0 0 64 64">
+    <path d="M15 12C8 17 5 24 5 32s3 15 10 20M49 12c7 5 10 12 10 20s-3 15-10 20" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="17" fill="none" stroke="currentColor" stroke-width="3.5"/>
+    <path d="M32 21v14M32 42v.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="warn-abs" viewBox="0 0 64 64">
+    <path d="M14 13C7 18 4 25 4 32s3 14 10 19M50 13c7 5 10 12 10 19s-3 14-10 19" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="32" cy="32" r="19" fill="none" stroke="currentColor" stroke-width="3"/>
+    <text x="32" y="37" fill="currentColor" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">ABS</text>
+  </symbol>
+  <symbol id="warn-esc" viewBox="0 0 64 64">
+    <path d="M19 33 22 21a5 5 0 0 1 5-4h10a5 5 0 0 1 5 4l3 12M16 33h32v10H16zM21 43v5M43 43v5M22 28h20" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="m12 18 4-3m-6 14 5-1m33-10 4-3m-3 15 5-1M21 54c4-5 8-5 12 0m4 0c4-5 8-5 12 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="warn-engine" viewBox="0 0 64 64">
+    <path d="M13 24h8l5-6h16l5 6h5v7h6v14h-7l-4 6H20l-4-6h-5V28h2zM22 24v-6m17 6v-6M23 34v9m8-9v9m8-9v9" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="warn-oil" viewBox="0 0 64 64">
+    <path d="M8 23h28l7 7h8l5 6-12 2-8 8H14l-6-6zM15 23v-7h15M43 30l7-7h7" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M53 44c0-4 5-9 5-9s5 5 5 9a5 5 0 0 1-10 0z" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="warn-battery" viewBox="0 0 64 64">
+    <path d="M12 20h40v34H12zM21 14h9v6h-9zm15 0h9v6h-9zM21 37h13M27.5 30.5v13M40 37h7" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="warn-tpms" viewBox="0 0 64 64">
+    <path d="M17 13c-5 7-8 16-8 25a23 23 0 0 0 46 0c0-9-3-18-8-25M17 13l6 2m24-2-6 2" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+    <path d="M32 24v13M32 44v.5" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="warn-fuel" viewBox="0 0 64 64">
+    <path d="M12 55V13h25v42M9 55h31M17 20h15v14H17zM37 24h5l7 7v15a5 5 0 0 0 10 0V31l-7-8m-2 0 7 7" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="warn-coolant" viewBox="0 0 64 64">
+    <path d="M23 13v25a9 9 0 1 0 12 0V13a6 6 0 0 0-12 0zM23 26h12M29 31v10" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M8 53c4-4 8 4 12 0s8 4 12 0 8 4 12 0 8 4 12 0" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+  </symbol>
+
+  <symbol id="use-cruise" viewBox="0 0 64 64">
+    <path d="M10 43a23 23 0 1 1 44 0M32 31l12-11M14 35h6m28 0h3M32 12v6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="32" cy="31" r="3.5" fill="currentColor"/>
+  </symbol>
+  <symbol id="use-limiter" viewBox="0 0 64 64">
+    <path d="M8 40a24 24 0 1 1 48 0M32 28l12-10M13 35h5m28 0h5M32 9v6" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="32" cy="28" r="3.4" fill="currentColor"/>
+    <text x="32" y="57" fill="currentColor" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">LIM</text>
+  </symbol>
+  <symbol id="use-lane" viewBox="0 0 64 64">
+    <path d="m15 8-2 11m-2 8L9 39M7 47l-2 10m42-49 2 11m2 8 2 12m2 8 2 10" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="m23 34 3-11a3 3 0 0 1 3-2h6a3 3 0 0 1 3 2l3 11 4 3v13H19V37zM26 32h12M22 41h20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M23 47v3m18-3v3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="use-blindspot" viewBox="0 0 64 64">
+    <path d="M6 38 9 29h15l4 9v10H6zM10 29l2-5h9l3 5m-16 9h22M35 20l2-7h12l3 7v9H35zM38 13l2-4h7l2 4m-14 7h17" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M47 38c5 0 8 3 10 7m-10-1c3 0 5 2 6 4" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="use-startstop" viewBox="0 0 64 64">
+    <path d="M50 24a21 21 0 1 0 3 13M50 12v13H37" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="30" y="43" fill="currentColor" font-family="Arial,sans-serif" font-size="25" font-weight="700" text-anchor="middle">A</text>
+  </symbol>
+  <symbol id="use-ice" viewBox="0 0 64 64">
+    <path d="M32 7v50M10 19l44 26M10 45l44-26M27 12l5-5 5 5M27 52l5 5 5-5M12 25l-2-6 7 0m35 20 2 6-7 0M17 45l-7 0 2-6m35-20 7 0-2 6M27 24l5 5 5-5m-10 16 5-5 5 5" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+</svg>

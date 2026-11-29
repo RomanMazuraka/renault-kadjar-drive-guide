@@ -220,13 +220,25 @@
   document.querySelectorAll('[data-open-photo]').forEach((button) => {
     button.addEventListener('click', () => {
       if (button.hasAttribute('data-engine-photo')) {
-        openPhoto('assets/engine-bay.png', 'Моторний відсік з підписами українською та чеською', 'Під капотом / Pod kapotou');
+        openPhoto('assets/engine-bay.jpg', 'Моторний відсік з підписами українською та чеською', 'Під капотом / Pod kapotou');
       } else {
         const image = document.querySelector('[data-gallery-image]');
         const caption = document.querySelector('[data-gallery-caption]');
         openPhoto(image.src, image.alt, caption.textContent.replace(/\s+/g, ' ').trim());
       }
     });
+  });
+  document.querySelector('[data-open-symbol-overview]').addEventListener('click', () => {
+    const caption = document.body.dataset.language === 'cs'
+      ? 'Přehled hlavních symbolů a světel'
+      : document.body.dataset.language === 'uk'
+        ? 'Огляд основних символів і світла'
+        : 'Огляд основних символів і світла / Přehled hlavních symbolů a světel';
+    openPhoto(
+      'assets/kadjar-dashboard-symbols.jpg',
+      'Двомовний огляд символів Renault Kadjar / Dvojjazyčný přehled symbolů Renault Kadjar',
+      caption
+    );
   });
   document.querySelector('[data-close-photo]').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', (event) => {
