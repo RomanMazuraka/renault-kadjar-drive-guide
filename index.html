@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d2a">
+  <meta name="description" content="Інтерактивний українсько-чеський посібник з перевірки Renault Kadjar перед поїздкою.">
+  <title>Перед поїздкою — Renault Kadjar | Před jízdou</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-language="both">
+  <header class="site-header no-print">
+    <a class="brand" href="#top" aria-label="Renault Kadjar">
+      <span class="brand-mark">K</span>
+      <span>КАДЖАР <small>KADJAR</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Навігація сторінкою / Navigace na stránce">
+      <a href="#visual"><span class="lang-uk">Огляд</span><span class="lang-cs">Kontrola</span></a>
+      <a href="#lights"><span class="lang-uk">Світло</span><span class="lang-cs">Světla</span></a>
+      <a href="#tires"><span class="lang-uk">Шини</span><span class="lang-cs">Pneumatiky</span></a>
+      <a href="#hood"><span class="lang-uk">Під капотом</span><span class="lang-cs">Pod kapotou</span></a>
+      <a href="#equipment"><span class="lang-uk">Оснащення</span><span class="lang-cs">Výbava</span></a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Мова сторінки / Jazyk stránky">
+      <button type="button" data-language-choice="both" aria-pressed="true">UA + CZ</button>
+      <button type="button" data-language-choice="uk" aria-pressed="false">UA</button>
+      <button type="button" data-language-choice="cs" aria-pressed="false">CZ</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="lang-uk">КОРОТКИЙ ПОСІБНИК ДЛЯ УЧНЯ</span><span class="lang-cs">STRUČNÝ PRŮVODCE PRO ŽÁKA</span></p>
+        <h1><span class="lang-uk">Перевір автомобіль<br>перед поїздкою</span><span class="lang-cs">Zkontroluj auto<br>před jízdou</span></h1>
+        <p class="hero-lead"><span class="lang-uk">Пройди простий маршрут навколо Renault Kadjar: огляд, світло, шини, рідини та оснащення.</span><span class="lang-cs">Projdi jednoduchou kontrolu Renaultu Kadjar: karoserie, světla, pneumatiky, kapaliny a výbava.</span></p>
+        <div class="hero-actions no-print">
+          <a class="button button-primary" href="#visual"><span class="lang-uk">Почати перевірку</span><span class="lang-cs">Začít kontrolu</span><span aria-hidden="true">↘</span></a>
+          <button class="button button-quiet" type="button" data-print><span class="lang-uk">Зберегти як PDF</span><span class="lang-cs">Uložit jako PDF</span><span aria-hidden="true">↓</span></button>
+        </div>
+        <p class="print-hint no-print"><span class="lang-uk">PDF створиться через меню друку браузера — вибери «Зберегти як PDF».</span><span class="lang-cs">PDF vytvoříš v nabídce tisku prohlížeče — vyber „Uložit jako PDF“.</span></p>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/front-overview.png" alt="Червоний Renault Kadjar спереду з підписаними світловими приладами">
+        <figcaption><span class="lang-uk">Фото автомобіля з підписами</span><span class="lang-cs">Fotografie auta s popisky</span><span class="photo-index">01 / 05</span></figcaption>
+      </figure>
+      <div class="hero-note">
+        <span class="hero-note-number">5</span>
+        <p><strong><span class="lang-uk">кроків до виїзду</span><span class="lang-cs">kroků před jízdou</span></strong><br><span class="lang-uk">Візуально. Світло. Шини. Рідини. Оснащення.</span><span class="lang-cs">Vizuálně. Světla. Pneumatiky. Kapaliny. Výbava.</span></p>
+      </div>
+    </section>
+
+    <section class="progress-strip section-shell no-print" aria-label="Прогрес перевірки / Postup kontroly">
+      <div class="progress-copy">
+        <strong><span class="lang-uk">Твій прогрес</span><span class="lang-cs">Tvůj postup</span></strong>
+        <span data-progress-label aria-live="polite">0 / 13</span>
+      </div>
+      <div class="progress-track" role="progressbar" aria-label="Виконані пункти / Dokončené body" aria-valuemin="0" aria-valuemax="13" aria-valuenow="0">
+        <span data-progress-bar></span>
+      </div>
+      <button class="text-button" type="button" data-reset><span class="lang-uk">Скинути</span><span class="lang-cs">Vynulovat</span></button>
+    </section>
+
+    <section class="section-shell route-section">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="lang-uk">МАРШРУТ ПЕРЕВІРКИ</span><span class="lang-cs">POSTUP KONTROLY</span></p>
+        <h2><span class="lang-uk">Один обхід — п’ять зупинок</span><span class="lang-cs">Jedna obchůzka — pět zastávek</span></h2>
+        <p class="section-intro"><span class="lang-uk">Перевіряй послідовно. Якщо помітив несправність, не ігноруй її: повідом інструктора й виріши проблему до виїзду.</span><span class="lang-cs">Kontroluj postupně. Pokud si všimneš závady, neignoruj ji: řekni to instruktorovi a vyřeš problém před jízdou.</span></p>
+      </div>
+      <div class="route-line">
+        <a href="#visual" class="route-stop"><span>01</span><strong><span class="lang-uk">Автомобіль</span><span class="lang-cs">Vozidlo</span></strong><small><span class="lang-uk">обійди навколо</span><span class="lang-cs">obejdi kolem</span></small></a>
+        <a href="#lights" class="route-stop"><span>02</span><strong><span class="lang-uk">Світло</span><span class="lang-cs">Světla</span></strong><small><span class="lang-uk">перевір роботу</span><span class="lang-cs">ověř funkci</span></small></a>
+        <a href="#tires" class="route-stop"><span>03</span><strong><span class="lang-uk">Шини</span><span class="lang-cs">Pneumatiky</span></strong><small><span class="lang-uk">тиск і протектор</span><span class="lang-cs">tlak a dezén</span></small></a>
+        <a href="#hood" class="route-stop"><span>04</span><strong><span class="lang-uk">Під капотом</span><span class="lang-cs">Pod kapotou</span></strong><small><span class="lang-uk">рівні й витоки</span><span class="lang-cs">hladiny a úniky</span></small></a>
+        <a href="#equipment" class="route-stop"><span>05</span><strong><span class="lang-uk">Оснащення</span><span class="lang-cs">Výbava</span></strong><small><span class="lang-uk">STK і речі в авто</span><span class="lang-cs">STK a vybavení</span></small></a>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="visual">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="step-number">01</span> <span class="lang-uk">ПЕРШИЙ ОБХІД</span><span class="lang-cs">PRVNÍ OBCHŮZKA</span></p>
+        <h2><span class="lang-uk">Спочатку подивись на автомобіль зовні</span><span class="lang-cs">Nejdřív si prohlédni auto zvenku</span></h2>
+        <p class="section-intro"><span class="lang-uk">Обійди автомобіль і перевір його зверху вниз. Перед оглядом прибери сніг та лід зі скла, дзеркал, фар, номерних знаків і даху.</span><span class="lang-cs">Obejdi auto a prohlédni ho shora dolů. Před kontrolou odstraň sníh a led ze skel, zrcátek, světel, registračních značek a střechy.</span></p>
+      </div>
+      <div class="visual-grid">
+        <div class="check-list">
+          <label class="check-row"><input type="checkbox" data-check><span class="check-copy"><strong><span class="lang-uk">Дах, кузов і скло</span><span class="lang-cs">Střecha, karoserie a skla</span></strong><small><span class="lang-uk">Немає льоду, снігу, тріщин чи небезпечних пошкоджень.</span><span class="lang-cs">Bez ledu, sněhu, prasklin a nebezpečného poškození.</span></small></span></label>
+          <label class="check-row"><input type="checkbox" data-check><span class="check-copy"><strong><span class="lang-uk">Дзеркала й оглядовість</span><span class="lang-cs">Zrcátka a výhled</span></strong><small><span class="lang-uk">Дзеркала цілі й чисті; огляд водія не закривають речі чи наліпки.</span><span class="lang-cs">Zrcátka jsou celá a čistá; výhled řidiče neomezují předměty ani nálepky.</span></small></span></label>
+          <label class="check-row"><input type="checkbox" data-check><span class="check-copy"><strong><span class="lang-uk">Фари, ліхтарі й номерні знаки</span><span class="lang-cs">Světlomety, svítilny a registrační značky</span></strong><small><span class="lang-uk">Чисті, на місці, без видимих тріщин; знаки читаються.</span><span class="lang-cs">Jsou čisté, na místě a bez viditelných prasklin; značky jsou čitelné.</span></small></span></label>
+          <label class="check-row"><input type="checkbox" data-check><span class="check-copy"><strong><span class="lang-uk">Простір під автомобілем</span><span class="lang-cs">Prostor pod vozidlem</span></strong><small><span class="lang-uk">Немає нових плям або калюж робочих рідин.</span><span class="lang-cs">Nejsou vidět nové skvrny ani louže provozních kapalin.</span></small></span></label>
+          <label class="check-row"><input type="checkbox" data-check><span class="check-copy"><strong><span class="lang-uk">Двері, кришки й вантаж</span><span class="lang-cs">Dveře, víka a náklad</span></strong><small><span class="lang-uk">Усе зачинено; речі в салоні та багажнику закріплені.</span><span class="lang-cs">Vše je zavřené; předměty v kabině i zavazadlovém prostoru jsou zajištěné.</span></small></span></label>
+        </div>
+        <aside class="tip-panel">
+          <span class="tip-tag"><span class="lang-uk">ПРАВИЛО ОГЛЯДУ</span><span class="lang-cs">PRAVIDLO KONTROLY</span></span>
+          <h3><span class="lang-uk">Зверху вниз, навколо авто</span><span class="lang-cs">Shora dolů, kolem auta</span></h3>
+          <p><span class="lang-uk">Сніг на даху може злетіти під час руху й обмежити огляд. Перед стартом також перевір, що зона навколо автомобіля вільна.</span><span class="lang-cs">Sníh ze střechy může za jízdy spadnout a omezit výhled. Před rozjezdem také zkontroluj, že je prostor kolem auta volný.</span></p>
+          <a class="inline-link" href="#gallery"><span class="lang-uk">Перейти до фото зі світлом</span><span class="lang-cs">Přejít k fotografiím světel</span><span aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="content-section section-shell section-dark" id="lights">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="step-number">02</span> <span class="lang-uk">СВІТЛОВІ ПРИЛАДИ</span><span class="lang-cs">SVĚTELNÁ ZAŘÍZENÍ</span></p>
+        <h2><span class="lang-uk">Увімкни — обійди — перевір</span><span class="lang-cs">Zapni — obejdi — zkontroluj</span></h2>
+        <p class="section-intro"><span class="lang-uk">Обери режим нижче й подивись, що перевірити. Для стоп-сигналів і світла заднього ходу попроси іншу людину допомогти.</span><span class="lang-cs">Vyber režim a podívej se, co zkontrolovat. U brzdových a zpětných světel požádej o pomoc druhou osobu.</span></p>
+      </div>
+      <div class="light-workbench">
+        <div class="light-selector">
+          <div class="selector-label"><span class="lang-uk">ОБЕРИ СВІТЛО</span><span class="lang-cs">VYBER SVĚTLO</span></div>
+          <div class="light-buttons" role="group" aria-label="Вибрати світло для перевірки / Vyber světlo ke kontrole">
+            <button class="light-button is-active" type="button" data-light="drl" aria-pressed="true"><span class="mini-light">01</span><span><span class="lang-uk">Денні ходові</span><span class="lang-cs">Denní svícení</span></span></button>
+            <button class="light-button" type="button" data-light="position" aria-pressed="false"><span class="mini-light">02</span><span><span class="lang-uk">Габаритні</span><span class="lang-cs">Obrysová</span></span></button>
+            <button class="light-button" type="button" data-light="low" aria-pressed="false"><span class="mini-light">03</span><span><span class="lang-uk">Ближнє світло</span><span class="lang-cs">Potkávací</span></span></button>
+            <button class="light-button" type="button" data-light="high" aria-pressed="false"><span class="mini-light">04</span><span><span class="lang-uk">Дальнє світло</span><span class="lang-cs">Dálková</span></span></button>
+            <button class="light-button" type="button" data-light="turn" aria-pressed="false"><span class="mini-light">05</span><span><span class="lang-uk">Поворотники й аварійка</span><span class="lang-cs">Směrová a výstražná</span></span></button>
+            <button class="light-button" type="button" data-light="front-fog" aria-pressed="false"><span class="mini-light">06</span><span><span class="lang-uk">Передні протитуманні</span><span class="lang-cs">Přední mlhová</span></span></button>
+            <button class="light-button" type="button" data-light="rear-fog" aria-pressed="false"><span class="mini-light">07</span><span><span class="lang-uk">Задній протитуманний</span><span class="lang-cs">Zadní mlhové</span></span></button>
+            <button class="light-button" type="button" data-light="brake" aria-pressed="false"><span class="mini-light">08</span><span><span class="lang-uk">Стоп-сигнали</span><span class="lang-cs">Brzdová světla</span></span></button>
+            <button class="light-button" type="button" data-light="reverse" aria-pressed="false"><span class="mini-light">09</span><span><span class="lang-uk">Задній хід</span><span class="lang-cs">Zpětná světla</span></span></button>
+            <button class="light-button" type="button" data-light="plate" aria-pressed="false"><span class="mini-light">10</span><span><span class="lang-uk">Номерний знак</span><span class="lang-cs">Registrační značka</span></span></button>
+          </div>
+        </div>
+        <div class="light-detail" aria-live="polite">
+          <div class="light-detail-top">
+            <div class="dash-icon" data-light-icon role="img"></div>
+            <div>
+              <p class="eyebrow"><span class="lang-uk">ПЕРЕВІРКА</span><span class="lang-cs">KONTROLA</span></p>
+              <h3 data-light-title><span class="lang-uk">Денні ходові вогні</span><span class="lang-cs">Světla pro denní svícení</span></h3>
+            </div>
+          </div>
+          <p class="light-instruction" data-light-instruction><span class="lang-uk">Увімкни режим денних ходових вогнів і перевір передні світлові смуги. На деяких версіях окремий індикатор на панелі не загоряється.</span><span class="lang-cs">Zapni denní svícení a zkontroluj přední světelné pásy. U některých verzí se samostatná kontrolka na přístrojové desce nerozsvítí.</span></p>
+          <div class="light-assist" data-light-assist hidden>
+            <span class="assist-mark">!</span><p data-light-assist-copy></p>
+          </div>
+          <label class="check-row light-check no-print"><input type="checkbox" data-check><span class="check-copy"><strong><span class="lang-uk">Перевірку світла завершено</span><span class="lang-cs">Kontrola světel dokončena</span></strong><small><span class="lang-uk">Познач, коли перевірив усі режими зі списку.</span><span class="lang-cs">Zaškrtni po kontrole všech režimů v seznamu.</span></small></span></label>
+          <p class="small-note"><span class="lang-uk">Значок на панелі може трохи відрізнятися залежно від комплектації. Перевіряй значення в посібнику саме цього автомобіля.</span><span class="lang-cs">Symbol na přístrojové desce se může podle výbavy mírně lišit. Ověř jeho význam v návodu k tomuto vozidlu.</span></p>
+        </div>
+      </div>
+      <div class="dashboard-legend">
+        <div class="legend-heading"><span class="lang-uk">ЗНАКИ, ЯКІ МОЖУТЬ З’ЯВИТИСЯ НА ПАНЕЛІ</span><span class="lang-cs">SYMBOLY NA PŘÍSTROJOVÉ DESCE</span></div>
+        <div class="legend-grid">
+          <div class="legend-item"><span class="symbol-icon" data-symbol="position" aria-hidden="true"></span><span><strong><span class="lang-uk">Габаритні</span><span class="lang-cs">Obrysová</span></strong><small><span class="lang-uk">зазвичай зелений</span><span class="lang-cs">obvykle zelená</span></small></span></div>
+          <div class="legend-item"><span class="symbol-icon" data-symbol="low" aria-hidden="true"></span><span><strong><span class="lang-uk">Ближнє</span><span class="lang-cs">Potkávací</span></strong><small><span class="lang-uk">зазвичай зелений</span><span class="lang-cs">obvykle zelená</span></small></span></div>
+          <div class="legend-item"><span class="symbol-icon" data-symbol="high" aria-hidden="true"></span><span><strong><span class="lang-uk">Дальнє</span><span class="lang-cs">Dálková</span></strong><small><span class="lang-uk">зазвичай синій</span><span class="lang-cs">obvykle modrá</span></small></span></div>
+          <div class="legend-item"><span class="symbol-icon" data-symbol="front-fog" aria-hidden="true"></span><span><strong><span class="lang-uk">Передні протитуманні</span><span class="lang-cs">Přední mlhová</span></strong><small><span class="lang-uk">зазвичай зелений</span><span class="lang-cs">obvykle zelená</span></small></span></div>
+          <div class="legend-item"><span class="symbol-icon" data-symbol="rear-fog" aria-hidden="true"></span><span><strong><span class="lang-uk">Задній протитуманний</span><span class="lang-cs">Zadní mlhové</span></strong><small><span class="lang-uk">зазвичай жовтий</span><span class="lang-cs">obvykle žlutá</span></small></span></div>
+          <div class="legend-item"><span class="symbol-icon" data-symbol="turn" aria-hidden="true"></span><span><strong><span class="lang-uk">Поворотники</span><span class="lang-cs">Směrová světla</span></strong><small><span class="lang-uk">зелені стрілки</span><span class="lang-cs">zelené šipky</span></small></span></div>
+        </div>
+      </div>
+      <div class="light-footnote">
+        <span class="footnote-index">01</span>
+        <p><strong><span class="lang-uk">Два режими з помічником.</span><span class="lang-cs">U dvou režimů pomůže druhá osoba.</span></strong> <span class="lang-uk">Для стоп-сигналів натисни педаль гальма; помічник перевірить задні ліхтарі. Для заднього ходу надійно зафіксуй автомобіль, увімкни запалювання та передачу заднього ходу за інструкцією авто; помічник перевірить ліхтар. Не стій за автомобілем, якщо він може рушити.</span><span class="lang-cs">U brzdových světel sešlápni brzdový pedál a druhá osoba zkontroluje zadní svítilny. U zpětných světel vozidlo bezpečně zajisti, zapni zapalování a zpátečku podle návodu; druhá osoba světlo zkontroluje. Nestůj za autem, pokud by se mohlo rozjet.</span>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="lang-uk">ФОТОГАЛЕРЕЯ</span><span class="lang-cs">FOTOGALERIE</span></p>
+        <h2><span class="lang-uk">Знайди світло на фотографіях</span><span class="lang-cs">Najdi světla na fotografiích</span></h2>
+        <p class="section-intro"><span class="lang-uk">Натисни мініатюру, щоб відкрити потрібний ракурс. Натисни на велике фото, щоб збільшити його.</span><span class="lang-cs">Klikni na náhled a zobraz příslušný pohled. Kliknutím na velkou fotografii ji zvětšíš.</span></p>
+      </div>
+      <div class="gallery-layout">
+        <div class="gallery-view">
+          <button type="button" class="gallery-image-button no-print" data-open-photo aria-label="Збільшити фото / Zvětšit fotografii">
+            <img data-gallery-image src="assets/front-overview.png" alt="Передня частина Renault Kadjar з підписаними світловими приладами">
+            <span class="zoom-hint"><span class="lang-uk">Натисни, щоб збільшити</span><span class="lang-cs">Kliknutím zvětšíš</span><span aria-hidden="true">＋</span></span>
+          </button>
+          <img class="print-gallery-main" src="assets/front-overview.png" alt="Передня частина автомобіля">
+          <div class="gallery-caption"><span data-gallery-caption><span class="lang-uk">Передня частина автомобіля</span><span class="lang-cs">Přední část vozidla</span></span><span class="photo-index">05 / 05</span></div>
+        </div>
+        <div class="gallery-picker no-print" role="group" aria-label="Вибрати фото / Vybrat fotografii">
+          <button type="button" class="gallery-thumb is-active" data-photo="assets/front-overview.png" data-alt="Передня частина Renault Kadjar з підписаними світловими приладами" data-caption-uk="Передня частина автомобіля" data-caption-cs="Přední část vozidla" aria-pressed="true"><img src="assets/front-overview.png" alt=""><span><b>01</b><span class="lang-uk">Спереду</span><span class="lang-cs">Zepředu</span></span></button>
+          <button type="button" class="gallery-thumb" data-photo="assets/front-lights.png" data-alt="Крупний план передньої фари з підписами" data-caption-uk="Передня фара зблизька" data-caption-cs="Přední světlomet zblízka" aria-pressed="false"><img src="assets/front-lights.png" alt=""><span><b>02</b><span class="lang-uk">Передня фара</span><span class="lang-cs">Přední světlomet</span></span></button>
+          <button type="button" class="gallery-thumb" data-photo="assets/rear-overview.png" data-alt="Задня частина Renault Kadjar з підписами світлових приладів" data-caption-uk="Задня частина автомобіля" data-caption-cs="Zadní část vozidla" aria-pressed="false"><img src="assets/rear-overview.png" alt=""><span><b>03</b><span class="lang-uk">Ззаду</span><span class="lang-cs">Zezadu</span></span></button>
+          <button type="button" class="gallery-thumb" data-photo="assets/rear-lights.png" data-alt="Крупний план задніх ліхтарів з підписами" data-caption-uk="Задні ліхтарі зблизька" data-caption-cs="Zadní svítilny zblízka" aria-pressed="false"><img src="assets/rear-lights.png" alt=""><span><b>04</b><span class="lang-uk">Задні ліхтарі</span><span class="lang-cs">Zadní svítilny</span></span></button>
+        </div>
+      </div>
+      <div class="print-gallery" aria-hidden="true">
+        <figure><img src="assets/front-overview.png" alt=""><figcaption>01 · Передня частина / Přední část</figcaption></figure>
+        <figure><img src="assets/front-lights.png" alt=""><figcaption>02 · Передня фара / Přední světlomet</figcaption></figure>
+        <figure><img src="assets/rear-overview.png" alt=""><figcaption>03 · Задня частина / Zadní část</figcaption></figure>
+        <figure><img src="assets/rear-lights.png" alt=""><figcaption>04 · Задні ліхтарі / Zadní svítilny</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="content-section section-shell section-warm" id="tires">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="step-number">03</span> <span class="lang-uk">ШИНИ Й КОЛЕСА</span><span class="lang-cs">PNEUMATIKY A KOLA</span></p>
+        <h2><span class="lang-uk">Тиск — за наліпкою, протектор — за виміром</span><span class="lang-cs">Tlak podle štítku, dezén změř</span></h2>
+        <p class="section-intro"><span class="lang-uk">Оглянь усі чотири шини: немає порізів, здуттів, сторонніх предметів або помітно спущеного колеса?</span><span class="lang-cs">Prohlédni všechny čtyři pneumatiky: nejsou pořezané, vypouklé, propíchnuté nebo viditelně podhuštěné?</span></p>
+      </div>
+      <div class="tire-grid">
+        <div class="tire-main">
+          <div class="tire-number">01</div>
+          <h3><span class="lang-uk">Перевір тиск</span><span class="lang-cs">Zkontroluj tlak</span></h3>
+          <p><span class="lang-uk">У мультимедійній системі цього Kadjar відкрий екран тиску шин: прямі датчики показують окреме поточне значення для кожного з чотирьох коліс — наприклад, 2,5 bar. Наліпка на дверях водія задає рекомендований тиск з урахуванням шин і завантаження авто.</span><span class="lang-cs">V multimediálním systému tohoto Kadjaru otevři obrazovku tlaku pneumatik: přímé senzory zobrazují aktuální hodnotu zvlášť pro každé ze čtyř kol — například 2,5 bar. Štítek na dveřích řidiče uvádí doporučený tlak podle pneumatik a zatížení auta.</span></p>
+          <div class="pressure-label">
+            <span class="pressure-icon" aria-hidden="true">PSI<br><b>bar</b></span>
+            <span><strong><span class="lang-uk">Не вгадуй значення</span><span class="lang-cs">Tlak neodhaduj</span></strong><small><span class="lang-uk">Знайди наліпку на дверях водія.</span><span class="lang-cs">Najdi štítek na dveřích řidiče.</span></small></span>
+          </div>
+        </div>
+        <div class="tire-facts">
+          <div class="tread-block">
+            <p class="fact-label"><span class="lang-uk">МІНІМАЛЬНИЙ ПРОТЕКТОР</span><span class="lang-cs">MINIMÁLNÍ DEZÉN</span></p>
+            <div class="tread-values"><div><strong>1,6 <small>mm</small></strong><span><span class="lang-uk">літня шина</span><span class="lang-cs">letní pneumatika</span></span></div><div><strong>4 <small>mm</small></strong><span><span class="lang-uk">зимова шина*</span><span class="lang-cs">zimní pneumatika*</span></span></div></div>
+            <p class="micro-note"><span class="lang-uk">* У Чехії для авто до 3,5 т зимові шини з протектором не менше 4 мм потрібні з 1 листопада до 31 березня, коли на дорозі є або очікуються сніг, лід чи іній.</span><span class="lang-cs">* V ČR musí mít auto do 3,5 t od 1. listopadu do 31. března zimní pneumatiky s dezénem alespoň 4 mm, pokud je na silnici souvislý sníh, led či námraza nebo je lze očekávat.</span></p>
+          </div>
+          <div class="measure-block">
+            <h3><span class="lang-uk">Як виміряти?</span><span class="lang-cs">Jak měřit?</span></h3>
+            <p><span class="lang-uk">Використай вимірювач глибини протектора в основних канавках. Перевір кілька місць по ширині й окружності шини. Також знайди індикатори зносу TWI.</span><span class="lang-cs">Použij hloubkoměr dezénu v hlavních drážkách. Změř několik míst po šířce i obvodu pneumatiky. Najdi také indikátory opotřebení TWI.</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="tire-bottom">
+        <div class="check-list check-list-compact">
+          <label class="check-row"><input type="checkbox" data-check><span class="check-copy"><strong><span class="lang-uk">Показники чотирьох датчиків TPMS</span><span class="lang-cs">Údaje čtyř senzorů TPMS</span></strong><small><span class="lang-uk">Відкрий екран тиску шин у мультимедіа. Порівняй показання кожного колеса з рекомендованим тиском на наліпці.</span><span class="lang-cs">Otevři obrazovku tlaku pneumatik v multimédiích. Porovnej údaj u každého kola s doporučeným tlakem na štítku.</span></small></span></label>
+          <label class="check-row"><input type="checkbox" data-check><span class="check-copy"><strong><span class="lang-uk">Протектор, боковини й кріплення</span><span class="lang-cs">Dezén, boky a upevnění kol</span></strong><small><span class="lang-uk">Перевір глибину, пошкодження, видимі болти та відсутність сторонніх предметів.</span><span class="lang-cs">Zkontroluj hloubku, poškození, viditelné šrouby a cizí předměty.</span></small></span></label>
+        </div>
+        <aside class="tip-panel tip-panel-light">
+          <span class="tip-tag"><span class="lang-uk">ДЕ ПІДКАЧАТИ</span><span class="lang-cs">KDE DOFOUKNOUT</span></span>
+          <p><span class="lang-uk">Перевір показання всіх чотирьох датчиків. Якщо тиск нижчий за норму з наліпки — підкачай колесо компресором і перевір значення ще раз. Манометр можна використати, якщо показання на екрані недоступні.</span><span class="lang-cs">Zkontroluj údaje všech čtyř senzorů. Je-li tlak nižší než hodnota na štítku, pneumatiku dofoukni kompresorem a hodnotu znovu ověř. Tlakoměr použij, pokud údaje na displeji nejsou dostupné.</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="hood">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="step-number">04</span> <span class="lang-uk">ПІД КАПОТОМ</span><span class="lang-cs">POD KAPOTOU</span></p>
+        <h2><span class="lang-uk">Перевір рівні на рівному місці</span><span class="lang-cs">Hladiny kontroluj na rovině</span></h2>
+        <p class="section-intro"><span class="lang-uk">Заглуши двигун і дотримуйся інструкції автомобіля. Не відкривай кришку системи охолодження на гарячому двигуні — рідина під тиском може спричинити опіки.</span><span class="lang-cs">Vypni motor a řiď se návodem k vozidlu. Neotvírej víčko chladicí soustavy u horkého motoru — kapalina pod tlakem může způsobit popálení.</span></p>
+      </div>
+      <div class="engine-layout">
+        <button class="engine-photo-button no-print" type="button" data-open-photo data-engine-photo aria-label="Збільшити фото підкапотного простору / Zvětšit fotografii motorového prostoru">
+          <img src="assets/engine-bay.png" alt="Моторний відсік Renault Kadjar з підписами українською та чеською і стрілками">
+          <span class="photo-chip"><span class="lang-uk">ФОТО ПІД КАПОТОМ</span><span class="lang-cs">FOTO MOTOROVÉHO PROSTORU</span><span aria-hidden="true">＋</span></span>
+        </button>
+        <img class="engine-photo-print" src="assets/engine-bay.png" alt="Моторний відсік з підписами">
+        <div class="engine-copy">
+          <div class="fluid-item"><span class="fluid-number">01</span><p><strong><span class="lang-uk">Моторна олива</span><span class="lang-cs">Motorový olej</span></strong><small><span class="lang-uk">Перевір рівень щупом за інструкцією: авто стоїть рівно, двигун вимкнений і достатньо охолонув.</span><span class="lang-cs">Zkontroluj hladinu měrkou podle návodu: auto stojí na rovině, motor je vypnutý a dostatečně vychladlý.</span></small></p></div>
+          <div class="fluid-item"><span class="fluid-number">02</span><p><strong><span class="lang-uk">Охолоджувальна рідина</span><span class="lang-cs">Chladicí kapalina</span></strong><small><span class="lang-uk">Рівень перевіряй лише на холодному двигуні. Гарячу кришку не відкривай.</span><span class="lang-cs">Hladinu kontroluj pouze u studeného motoru. Horké víčko neotvírej.</span></small></p></div>
+          <div class="fluid-item"><span class="fluid-number">03</span><p><strong><span class="lang-uk">Гальмівна рідина</span><span class="lang-cs">Brzdová kapalina</span></strong><small><span class="lang-uk">Візуально перевір рівень між позначками MIN і MAX. Якщо рівень низький — повідом інструктора, не доливай навмання.</span><span class="lang-cs">Vizuálně zkontroluj hladinu mezi značkami MIN a MAX. Je-li nízká, řekni to instruktorovi a nedolévej kapalinu naslepo.</span></small></p></div>
+          <div class="fluid-item"><span class="fluid-number">04</span><p><strong><span class="lang-uk">Рідина омивача скла</span><span class="lang-cs">Kapalina do ostřikovačů</span></strong><small><span class="lang-uk">Перевір запас і долий відповідну рідину, якщо потрібно.</span><span class="lang-cs">Zkontroluj zásobu a případně doplň vhodnou kapalinu.</span></small></p></div>
+          <div class="fluid-item"><span class="fluid-number">05</span><p><strong><span class="lang-uk">Акумулятор і ремінь генератора</span><span class="lang-cs">Akumulátor a řemen alternátoru</span></strong><small><span class="lang-uk">Оглянь лише візуально: пошкодження, послаблення, сліди витоку. Рухомі частини не торкайся.</span><span class="lang-cs">Prohlédni pouze pohledem: poškození, uvolnění a známky úniku. Pohyblivých částí se nedotýkej.</span></small></p></div>
+          <label class="check-row engine-check no-print"><input type="checkbox" data-check><span class="check-copy"><strong><span class="lang-uk">Перевір під капотом</span><span class="lang-cs">Zkontrolováno pod kapotou</span></strong><small><span class="lang-uk">На холодному двигуні й за інструкцією.</span><span class="lang-cs">U studeného motoru a podle návodu.</span></small></span></label>
+        </div>
+      </div>
+      <div class="under-car-note">
+        <span class="under-car-icon" aria-hidden="true">↘</span>
+        <p><strong><span class="lang-uk">Під автомобілем сухо?</span><span class="lang-cs">Je pod autem sucho?</span></strong><br><span class="lang-uk">Якщо знайшов невідому калюжу або свіжий витік — не рушай, доки інструктор не перевірить авто.</span><span class="lang-cs">Pokud najdeš neznámou louži nebo čerstvý únik, nerozjížděj se, dokud auto nezkontroluje instruktor.</span></p>
+      </div>
+    </section>
+
+    <section class="content-section section-shell section-dark" id="equipment">
+      <div class="section-heading">
+        <p class="eyebrow"><span class="step-number">05</span> <span class="lang-uk">STK ТА ОСНАЩЕННЯ</span><span class="lang-cs">STK A VÝBAVA</span></p>
+        <h2><span class="lang-uk">Документи й речі, які мають бути готові</span><span class="lang-cs">Doklady a výbava, které mají být připravené</span></h2>
+        <p class="section-intro"><span class="lang-uk">Перевір строк технічного огляду та наявність основного оснащення перед поїздкою.</span><span class="lang-cs">Před jízdou ověř platnost technické prohlídky a základní výbavu.</span></p>
+      </div>
+      <div class="stk-panel">
+        <div class="stk-date-mark" aria-hidden="true"><span>STK</span><b>✓</b></div>
+        <div>
+          <p class="eyebrow"><span class="lang-uk">ТЕХНІЧНИЙ ОГЛЯД</span><span class="lang-cs">TECHNICKÁ PROHLÍDKA</span></p>
+          <h3><span class="lang-uk">Перевір дату завершення STK</span><span class="lang-cs">Ověř konec platnosti STK</span></h3>
+          <p><span class="lang-uk">Контрольна наліпка на задньому номерному знаку — лише швидкий орієнтир. Точний строк перевір у протоколі останньої STK або за офіційними онлайн-даними. Знайти його можна на Portál dopravy, kontrolatachometru.cz, dataovozidlech.cz чи в застосунку eTechničák.</span><span class="lang-cs">Kontrolní nálepka na zadní registrační značce je jen rychlá orientace. Přesný konec platnosti ověř v protokolu z poslední STK nebo v oficiálních online údajích. Najdeš ho na Portálu dopravy, kontrolatachometru.cz, dataovozidlech.cz nebo v aplikaci eTechničák.</span></p>
+          <div class="source-links no-print">
+            <a href="https://portal.gov.cz/" target="_blank" rel="noreferrer"><span class="lang-uk">Portál dopravy</span><span class="lang-cs">Portál dopravy</span><span aria-hidden="true">↗</span></a>
+            <a href="https://kontrolatachometru.cz/" target="_blank" rel="noreferrer">kontrolatachometru.cz <span aria-hidden="true">↗</span></a>
+            <a href="https://dataovozidlech.cz/" target="_blank" rel="noreferrer">dataovozidlech.cz <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="equipment-heading">
+        <h3><span class="lang-uk">Оснащення автомобіля</span><span class="lang-cs">Výbava vozidla</span></h3>
+        <p><span class="lang-uk">Вимоги залежать від типу й оснащення авто. Для звичайного легкового автомобіля в Чехії зверни увагу на це:</span><span class="lang-cs">Požadavky závisí na typu a výbavě vozidla. U běžného osobního auta v ČR zkontroluj zejména:</span></p>
+      </div>
+      <div class="equipment-grid">
+        <article class="equipment-item required">
+          <span class="equipment-status"><span class="lang-uk">ПОВИННО БУТИ</span><span class="lang-cs">POVINNÉ</span></span>
+          <span class="equipment-icon" aria-hidden="true">+</span>
+          <h4><span class="lang-uk">Аптечка й аварійний трикутник</span><span class="lang-cs">Autolékárnička a výstražný trojúhelník</span></h4>
+          <p><span class="lang-uk">Аптечка має бути доступною, чистою та неушкодженою. Трикутник використовують для попередження про зупинене авто.</span><span class="lang-cs">Lékárnička má být přístupná, čistá a nepoškozená. Trojúhelník slouží k označení odstaveného auta.</span></p>
+          <label class="equipment-check no-print"><input type="checkbox" data-check><span><span class="lang-uk">Перевірено</span><span class="lang-cs">Zkontrolováno</span></span></label>
+        </article>
+        <article class="equipment-item required">
+          <span class="equipment-status"><span class="lang-uk">ОДИН ВАРІАНТ</span><span class="lang-cs">JEDNA MOŽNOST</span></span>
+          <span class="equipment-icon" aria-hidden="true">◉</span>
+          <h4><span class="lang-uk">Запасне колесо або рішення для проколу</span><span class="lang-cs">Rezerva nebo řešení defektu</span></h4>
+          <p><span class="lang-uk">Один із варіантів: запасне колесо з домкратом і ключем; комплект для ремонту шини (наприклад, герметик і компресор); шини Run-flat з індикатором втрати тиску; або договір на цілодобову допомогу з ремонтом шини по всій Чехії.</span><span class="lang-cs">Jedna z možností: rezervní kolo se zvedákem a klíčem; sada na opravu pneumatiky (například těsnicí prostředek a kompresor); pneumatiky Run-flat s indikací poklesu tlaku; nebo smluvní nepřetržitá asistenční služba pro opravu pneumatiky na celém území ČR.</span></p>
+          <label class="equipment-check no-print"><input type="checkbox" data-check><span><span class="lang-uk">Мій варіант перевірено</span><span class="lang-cs">Moje varianta zkontrolována</span></span></label>
+        </article>
+        <article class="equipment-item safety">
+          <span class="equipment-status"><span class="lang-uk">ТРИМАЙ ПОРУЧ</span><span class="lang-cs">MĚJ PO RUCE</span></span>
+          <span class="equipment-icon" aria-hidden="true">!</span>
+          <h4><span class="lang-uk">Світловідбивний жилет</span><span class="lang-cs">Reflexní vesta</span></h4>
+          <p><span class="lang-uk">Зберігай у салоні біля водія, щоб надягнути до виходу з авто під час аварійної зупинки.</span><span class="lang-cs">Ulož ji v kabině u řidiče, abys ji mohl obléct před vystoupením při nouzovém zastavení.</span></p>
+          <label class="equipment-check no-print"><input type="checkbox" data-check><span><span class="lang-uk">Є в салоні</span><span class="lang-cs">Je v kabině</span></span></label>
+        </article>
+        <article class="equipment-item recommended">
+          <span class="equipment-status"><span class="lang-uk">РЕКОМЕНДОВАНО</span><span class="lang-cs">DOPORUČENO</span></span>
+          <span class="equipment-icon" aria-hidden="true">+</span>
+          <h4><span class="lang-uk">Вогнегасник</span><span class="lang-cs">Hasicí přístroj</span></h4>
+          <p><span class="lang-uk">Корисно мати й надійно закріпити. Для звичайного легкового автомобіля категорії M1 він не входить до обов’язкової мінімальної výbavy у Чехії.</span><span class="lang-cs">Je užitečné ho mít a bezpečně upevnit. U běžného osobního auta kategorie M1 není v ČR součástí povinné minimální výbavy.</span></p>
+          <label class="equipment-check no-print"><input type="checkbox" data-check><span><span class="lang-uk">Є в автомобілі</span><span class="lang-cs">Je ve vozidle</span></span></label>
+        </article>
+      </div>
+      <p class="equipment-note"><span class="lang-uk"><strong>Запасні лампи й запобіжники:</strong> для сучасного легкового авто їх зазвичай не потрібно возити; несправність світла все одно треба усунути до поїздки.</span><span class="lang-cs"><strong>Náhradní žárovky a pojistky:</strong> v běžném moderním osobním autě je obvykle vozit nemusíš; závadu světla je přesto nutné před jízdou odstranit.</span></p>
+    </section>
+
+    <section class="closing-section section-shell">
+      <div>
+        <p class="eyebrow"><span class="lang-uk">ГОТОВО ДО ВИЇЗДУ?</span><span class="lang-cs">PŘIPRAVENO K JÍZDĚ?</span></p>
+        <h2><span class="lang-uk">Якщо щось не працює — скажи інструктору до старту.</span><span class="lang-cs">Když něco nefunguje, řekni to instruktorovi před jízdou.</span></h2>
+      </div>
+      <div class="closing-actions no-print">
+        <button class="button button-primary" type="button" data-print><span class="lang-uk">Зберегти пам’ятку як PDF</span><span class="lang-cs">Uložit přehled jako PDF</span><span aria-hidden="true">↓</span></button>
+        <button class="button button-outline" type="button" data-reset><span class="lang-uk">Почати перевірку спочатку</span><span class="lang-cs">Začít kontrolu znovu</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-shell">
+    <p><strong>RENAULT KADJAR</strong> <span>·</span> <span class="lang-uk">навчальна пам’ятка</span><span class="lang-cs">výukový přehled</span></p>
+    <p class="footer-note"><span class="lang-uk">Навчальний матеріал. Точний порядок перевірки та експлуатації звіряй із посібником автомобіля й чинними правилами Чехії.</span><span class="lang-cs">Výukový materiál. Přesný postup kontroly a používání ověř v návodu k vozidlu a v aktuálních pravidlech ČR.</span></p>
+    <div class="footer-sources">
+      <a href="https://md.gov.cz/Media/Media-a-tiskove-zpravy/BESIP-Zimni-pneumatiky-nejsou-pro-legraci" target="_blank" rel="noreferrer"><span class="lang-uk">Правила зимових шин — Мінтранс ЧР</span><span class="lang-cs">Zimní pneumatiky — MD ČR</span></a>
+      <a href="https://md.gov.cz/Media/Media-a-tiskove-zpravy/V-aute-uz-nebudou-povinne-nahradni-zarovky%2C-pojist?lang=cs-CZ" target="_blank" rel="noreferrer"><span class="lang-uk">Оснащення й запасні лампи — Мінтранс ЧР</span><span class="lang-cs">Výbava a náhradní žárovky — MD ČR</span></a>
+      <a href="https://md.gov.cz/getattachment/Media/Media-a-tiskove-zpravy/Mene-navstev-uradu%2C-automatizace-a-registracni-zna/FAQ_RZ_do-boxu-%281%29.pdf.aspx" target="_blank" rel="noreferrer"><span class="lang-uk">Перевірка строку STK — Мінтранс ЧР</span><span class="lang-cs">Ověření platnosti STK — MD ČR</span></a>
+      <a href="https://www.user-manual.renault.com/sites/renault/files/Kadjar-1287-8_ENG.pdf" target="_blank" rel="noreferrer"><span class="lang-uk">Посібник Renault Kadjar: контрольні символи</span><span class="lang-cs">Návod Renault Kadjar: kontrolky</span></a>
+    </div>
+  </footer>
+
+  <dialog class="photo-dialog no-print" data-photo-dialog aria-label="Збільшена фотографія / Zvětšená fotografie">
+    <button class="dialog-close" type="button" data-close-photo aria-label="Закрити / Zavřít">×</button>
+    <img data-dialog-image src="assets/front-overview.png" alt="">
+    <p data-dialog-caption></p>
+  </dialog>
+
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="dash-low" viewBox="0 0 120 72">
+      <path d="M109 16H82c-14 0-24 8-24 20s10 20 24 20h27zM53 21 14 31M53 36 14 46M53 51 14 61" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="dash-high" viewBox="0 0 120 72">
+      <path d="M109 16H82c-14 0-24 8-24 20s10 20 24 20h27zM49 21H12M49 36H12M49 51H12" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="dash-position" viewBox="0 0 120 72">
+      <path d="M44 17C28 23 28 49 44 55M76 17c16 6 16 32 0 38M29 23 12 17M27 36H9M29 49l-17 6M91 23l17-6M93 36h18M91 49l17 6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="dash-front-fog" viewBox="0 0 120 72">
+      <path d="M109 16H82c-14 0-24 8-24 20s10 20 24 20h27zM53 21 14 31M53 36 14 46M53 51 14 61M42 14c-8 5 8 8 0 13s8 8 0 13" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="dash-rear-fog" viewBox="0 0 120 72">
+      <path d="M11 16h27c14 0 24 8 24 20S52 56 38 56H11zM67 21h39M67 36h42M67 51h39M72 14c8 5-8 8 0 13s-8 8 0 13" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="dash-turn" viewBox="0 0 120 72">
+      <path d="M49 36H13M13 36l16-15M13 36l16 15M71 36h36M107 36 91 21M107 36 91 51" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+  </svg>
+</body>
+</html>
