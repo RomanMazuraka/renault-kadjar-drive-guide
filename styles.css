@@ -279,7 +279,17 @@ body[data-language="cs"] .lang-uk { display: none; }
 .engine-copy { border-top: 1px solid var(--line); }
 .fluid-item { display: grid; grid-template-columns: 39px 1fr; gap: 12px; padding: 17px 0; border-bottom: 1px solid var(--line); }
 .fluid-number { display: grid; width: 30px; height: 30px; place-items: center; border: 1px solid #d2d9dc; border-radius: 50%; color: #807016; font-size: .67rem; font-weight: 800; }
-.fluid-item p { margin: 0; }
+
+
+/* Mobile fixes approved in local preview */
+@media (max-width: 680px) {
+  .hero { padding-bottom: 38px; }
+  .hero-note { position: static; align-self: flex-end; max-width: 100%; margin-top: -10px; }
+  .light-detail-top { flex-wrap: wrap; gap: 13px; }
+  .dash-icon.has-note { flex: 0 0 100%; width: 100%; height: auto; min-height: 0; padding: 10px 12px; }
+  .dash-icon.has-note .lang-uk,
+  .dash-icon.has-note .lang-cs { font-size: .78rem; line-height: 1.45; }
+}
 .fluid-item strong, .fluid-item small { display: block; }
 .fluid-item strong { margin-bottom: 5px; font-family: 'Manrope', sans-serif; font-size: .92rem; }
 .fluid-item small { color: var(--ink-soft); font-size: .78rem; line-height: 1.55; }
